@@ -1,0 +1,58 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: aqua;
+
+}
+body{
+    background-color: rgb(255, 0, 0);
+    font-family: sans-serif;
+}
+.botao{
+    color: rgb(255, 230, 0);
+    width: fit-content;
+    margin-top: 30px;
+    background-color: blue;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: aliceblue;
+}
+.vitrine{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+}
+.card-crepusculo{
+    background-color: black;
+    color: aliceblue;
+    width: 350px;
+    border: 5pxsolid rgb(255, 255, 255);
+    height: 600px;  
+
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+    
+}
+.hero-images{
+    flex: 1;
+ 
+}
+.hero.imagem{
+    width: 100%;
+    max-width: 400px;
+}
+
+.card-crepusculo img{
+    width: 100%;
+}
+.conteudo{
+    padding: 10px;
+}
